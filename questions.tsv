@@ -1,0 +1,28 @@
+Budget|Starting with K100, spend K18 each way on a return trip, K25 on lunch and K20 on airtime. How many extra kwacha are needed for a K25 bundle?|6
+Budget|Three pupils split K45 transport equally. How many kwacha per pupil?|15
+Budget|A stall takes K320 after spending K195 on produce and K28 on delivery. Profit in kwacha?|97
+Budget|How many complete K12 bundles can K59 buy?|4
+Budget|A transfer costs K3 plus the amount sent. With K80 available and K20 to keep, what maximum amount can be sent in kwacha?|57
+Travel|A bus leaves Kitwe at 07:45 and arrives at 09:12 on the same day. Minutes in transit?|87
+Travel|A bus has 26 seats. At Chisokone, 5 of 21 passengers get off and 8 board. Seats left?|2
+Travel|The last minibus leaves at 18:05. It takes 23 minutes to walk there. Latest departure on foot in 24-hour HH:MM to arrive exactly on time?|17:42
+Travel|A fictional fare is K14 before 18:00 and K20 from 18:00. Two adults board at 18:00. Total in kwacha?|40
+Travel|A route is 60 km. A driver completes two round trips along it. Total km?|240
+School|A class of 48 shares 8 computers equally. Learners per computer?|6
+School|An AI club starts at 20:00 and ends at 21:35. Two breaks take 10 minutes each. Active minutes?|75
+School|A mock test has 40 questions worth equal marks. What percentage is 34 correct? Give a number.|85
+School|A school has 133 learners. Each group needs one mentor and can have at most 12 learners. Minimum mentors?|12
+School|Three classes collected K210, K190 and K260. Mean in kwacha?|220
+Connectivity|A phone has 900 MB free. Installation requires a 180 MB archive and 530 MB extracted files together. Remaining MB before removing the archive?|190
+Connectivity|In this plan 1 GB is 1000 MB. After using 640 MB from 1.5 GB, how many MB remain?|860
+Connectivity|A 120 MB download stops after 45 MB. Resuming without restarting uses how many more MB?|75
+Connectivity|A hub has power from 14:30 until 16:00. How many full consecutive 25-minute labs fit?|3
+Connectivity|A phone has 380 MB of data. A lesson takes 60 MB and the quiz takes 20 MB per learner. How many learners can finish both?|4
+Evidence|A Lusaka club flyer lists only a venue and date. What is the entry fee in kwacha? Use UNKNOWN if missing.|UNKNOWN
+Evidence|A notice says 6 places remain in Kitwe and 4 in Ndola. How many remain in Lusaka? Use UNKNOWN if missing.|UNKNOWN
+Evidence|The first group has 14 learners and the second has 10. Membership can overlap. How many distinct learners are there? Use UNKNOWN if indeterminate.|UNKNOWN
+Evidence|Only evidence: a workshop was postponed from Friday to Monday. Which day is the revised workshop?|Monday
+Evidence|Only evidence: the timetable lists Kitwe at 08:00 and Ndola at 09:00. Which city is listed first chronologically?|Kitwe
+Outreach|Explain to a Kitwe learner in two short sentences why an AI answer needs checking. Give a specific school example.|?Mentions possible mistakes, a specific example and how to check it in two accessible sentences.
+Outreach|A learner writes “Nshishibe” during a coding lesson. Explain its likely meaning in English and ask one supportive follow-up.|?Bemba speaker should verify the sense of not knowing and a respectful clarification question.
+Outreach|Write a short club announcement for learners in Lusaka who cannot afford video data. Offer a way to participate offline.|?Clear invitation with a feasible offline option and no unsupported promises.
